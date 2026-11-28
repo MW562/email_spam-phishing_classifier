@@ -1,0 +1,12 @@
+{
+  "rows_evaluated": 8088,
+  "false_positives": 73,
+  "false_negatives": 47,
+  "high_confidence_threshold": 0.9,
+  "high_confidence_errors": 5,
+  "metadata_breakdowns_created": {
+    "source": "reports\\original_holdout\\error_analysis\\error_rates_by_source.csv"
+  },
+  "length_breakdown": "reports\\original_holdout\\error_analysis\\error_rates_by_length.csv",
+  "split": "original-test"
+}

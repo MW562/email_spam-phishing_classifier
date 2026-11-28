@@ -10,6 +10,10 @@ __pycache__/
 # Environment variables / secrets
 .env
 
+# Keep private/manual email evaluation data out of version control
+data/evaluation/*.csv
+!data/evaluation/real_world_template.csv
+
 # VS Code
 .vscode/
 

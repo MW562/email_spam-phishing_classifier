@@ -1,0 +1,47 @@
+{
+  "rows_evaluated": 8088,
+  "label_meanings": {
+    "0": "legitimate",
+    "1": "malicious"
+  },
+  "class_distribution": {
+    "0": 3977,
+    "1": 4111
+  },
+  "accuracy": 0.9851632047477745,
+  "precision_malicious": 0.982354363065023,
+  "recall_malicious": 0.9885672585745561,
+  "f1_malicious": 0.98545101842871,
+  "false_positive_rate": 0.01835554438018607,
+  "false_negative_rate": 0.011432741425443932,
+  "confusion_matrix": {
+    "label_order": [
+      0,
+      1
+    ],
+    "values": [
+      [
+        3904,
+        73
+      ],
+      [
+        47,
+        4064
+      ]
+    ],
+    "true_negative": 3904,
+    "false_positive": 73,
+    "false_negative": 47,
+    "true_positive": 4064
+  },
+  "provenance": {
+    "model_path": "models\\email_classifier.pkl",
+    "model_sha256": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+    "data_path": "data\\processed\\emails.csv",
+    "data_sha256": "172039a794ded14edc4ea0a4720e6af7b6682b502bfd4db3679443195e79bdcd",
+    "split": "original-test",
+    "test_size": 0.2,
+    "random_state": 42,
+    "warning": "This reconstructs row indices used by the original training script. It is held out only if this exact model was fitted on the complementary rows of this exact dataset."
+  }
+}
