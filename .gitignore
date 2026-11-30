@@ -14,6 +14,15 @@ __pycache__/
 data/evaluation/*.csv
 !data/evaluation/real_world_template.csv
 
+# Generated synthetic inputs and prepared subsets (template remains tracked)
+data/synthetic/*.csv
+!data/synthetic/synthetic_legitimate_template.csv
+data/processed/synthetic_*.csv
+
+# Reports derived from private email bodies must remain local
+reports/real_world/**/*.csv
+reports/real_world/*.csv
+
 # VS Code
 .vscode/
 

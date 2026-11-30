@@ -1,3 +1,0 @@
-subject,body,label,category,source
-"Example subject","Manually reviewed message body",0,"newsletter","manual_review"
-"Example alert","Manually reviewed malicious message",1,"phishing","manual_review"

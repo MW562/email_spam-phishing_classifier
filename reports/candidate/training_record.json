@@ -1,0 +1,262 @@
+{
+  "experiment": "normalized_source_balanced_tfidf_logistic_regression_v1",
+  "created_with": {
+    "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "cloudpickle": "3.1.2",
+      "joblib": "1.6.0",
+      "narwhals": "2.25.0",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "python-dateutil": "2.9.0.post0",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "six": "1.17.0",
+      "threadpoolctl": "3.6.0",
+      "tzdata": "2026.3"
+    },
+    "sklearn_runtime": "1.9.0"
+  },
+  "inputs": {
+    "data_path": "data\\processed\\emails.csv",
+    "data_sha256": "172039a794ded14edc4ea0a4720e6af7b6682b502bfd4db3679443195e79bdcd",
+    "baseline_model_path": "models\\email_classifier.pkl",
+    "baseline_model_sha256_before": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+    "baseline_model_sha256_after": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0"
+  },
+  "dataset": {
+    "rows_loaded": 40437,
+    "valid_rows": 40437,
+    "invalid_records": {
+      "missing_text": 0,
+      "blank_after_normalization": 0,
+      "invalid_label": 0,
+      "excluded_total": 0
+    },
+    "near_duplicate_groups": 39729,
+    "near_duplicate_groups_with_conflicting_labels": 0,
+    "suspicious_length_counts": {
+      "length_le_20": 12,
+      "length_gt_100000": 18,
+      "length_gt_1000000": 2
+    },
+    "composition": [
+      {
+        "split": "excluded",
+        "source": "Enron",
+        "label": 0,
+        "rows": 115
+      },
+      {
+        "split": "excluded",
+        "source": "Enron",
+        "label": 1,
+        "rows": 39
+      },
+      {
+        "split": "excluded",
+        "source": "Nazario",
+        "label": 1,
+        "rows": 7
+      },
+      {
+        "split": "excluded",
+        "source": "Nigerian_Fraud",
+        "label": 1,
+        "rows": 19
+      },
+      {
+        "split": "excluded",
+        "source": "SpamAssasin",
+        "label": 1,
+        "rows": 41
+      },
+      {
+        "split": "test",
+        "source": "Enron",
+        "label": 0,
+        "rows": 3118
+      },
+      {
+        "split": "test",
+        "source": "Enron",
+        "label": 1,
+        "rows": 2740
+      },
+      {
+        "split": "test",
+        "source": "Nazario",
+        "label": 1,
+        "rows": 327
+      },
+      {
+        "split": "test",
+        "source": "Nigerian_Fraud",
+        "label": 1,
+        "rows": 705
+      },
+      {
+        "split": "test",
+        "source": "SpamAssasin",
+        "label": 0,
+        "rows": 859
+      },
+      {
+        "split": "test",
+        "source": "SpamAssasin",
+        "label": 1,
+        "rows": 339
+      },
+      {
+        "split": "train",
+        "source": "Enron",
+        "label": 0,
+        "rows": 12558
+      },
+      {
+        "split": "train",
+        "source": "Enron",
+        "label": 1,
+        "rows": 11175
+      },
+      {
+        "split": "train",
+        "source": "Nazario",
+        "label": 1,
+        "rows": 1230
+      },
+      {
+        "split": "train",
+        "source": "Nigerian_Fraud",
+        "label": 1,
+        "rows": 2595
+      },
+      {
+        "split": "train",
+        "source": "SpamAssasin",
+        "label": 0,
+        "rows": 3232
+      },
+      {
+        "split": "train",
+        "source": "SpamAssasin",
+        "label": 1,
+        "rows": 1338
+      }
+    ]
+  },
+  "split": {
+    "method": "baseline stratified test indices; candidate training relatives removed by normalized near-duplicate group",
+    "test_size": 0.2,
+    "random_seed": 42,
+    "train_rows": 32128,
+    "test_rows": 8088,
+    "training_rows_excluded_for_group_overlap": 221,
+    "manifest_path": "reports\\candidate\\split_manifest.csv",
+    "manifest_sha256": "092b262f2ba8d2d60124cc87d78e57e0ad8cd71157eeac480ac8b1786954d591"
+  },
+  "preprocessing": [
+    "decode HTML character references",
+    "Unicode NFKC normalization",
+    "remove Unicode Cf invisible formatting characters",
+    "collapse whitespace and trim",
+    "TF-IDF lowercase and Unicode accent stripping"
+  ],
+  "training": {
+    "architecture": "word TF-IDF + binary Logistic Regression",
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 60000
+    },
+    "logistic_regression": {
+      "max_iter": 2000,
+      "class_weight": null,
+      "random_state": 42
+    },
+    "sample_weighting": "equal class totals; equal source totals within each class",
+    "weight_summary": [
+      {
+        "source": "Enron",
+        "label": 0,
+        "rows": 12558,
+        "per_row_weight": 0.6395922917662048,
+        "total_weight": 8032.0
+      },
+      {
+        "source": "Enron",
+        "label": 1,
+        "rows": 11175,
+        "per_row_weight": 0.3593736017897092,
+        "total_weight": 4016.0
+      },
+      {
+        "source": "Nazario",
+        "label": 1,
+        "rows": 1230,
+        "per_row_weight": 3.265040650406504,
+        "total_weight": 4016.0
+      },
+      {
+        "source": "Nigerian_Fraud",
+        "label": 1,
+        "rows": 2595,
+        "per_row_weight": 1.5475915221579961,
+        "total_weight": 4016.0
+      },
+      {
+        "source": "SpamAssasin",
+        "label": 0,
+        "rows": 3232,
+        "per_row_weight": 2.485148514851485,
+        "total_weight": 8032.0
+      },
+      {
+        "source": "SpamAssasin",
+        "label": 1,
+        "rows": 1338,
+        "per_row_weight": 3.001494768310912,
+        "total_weight": 4016.0
+      }
+    ]
+  },
+  "holdout_metrics": {
+    "rows_evaluated": 8088,
+    "accuracy": 0.9786102868447082,
+    "precision_malicious": 0.9830716388616291,
+    "recall_malicious": 0.9747020189734857,
+    "f1_malicious": 0.9788689385611336,
+    "false_positive_rate": 0.017349761126477244,
+    "false_negative_rate": 0.02529798102651423,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          3908,
+          69
+        ],
+        [
+          104,
+          4007
+        ]
+      ],
+      "true_negative": 3908,
+      "false_positive": 69,
+      "false_negative": 104,
+      "true_positive": 4007
+    }
+  },
+  "artifact": {
+    "path": "models\\email_classifier_candidate.pkl",
+    "sha256": "972c6305f8c21f851fcdf3126da3f444a87ef9b8b4b795de8316491d8dd9ba40",
+    "bytes": 2845124
+  },
+  "diagnostic_dataset_used": false
+}

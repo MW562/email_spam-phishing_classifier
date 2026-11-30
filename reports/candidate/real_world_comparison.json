@@ -1,0 +1,631 @@
+{
+  "data": {
+    "path": "data\\evaluation\\real_world.csv",
+    "sha256": "fe895558c9c42c9201eee4812054a06e1f8d15594125eb3229f05b2b82caacfb",
+    "rows": 85,
+    "manifest": null,
+    "manifest_sha256": null,
+    "manifest_split": null
+  },
+  "baseline": {
+    "rows_evaluated": 85,
+    "label_meanings": {
+      "0": "legitimate",
+      "1": "malicious"
+    },
+    "class_distribution": {
+      "0": 48,
+      "1": 37
+    },
+    "accuracy": 0.49411764705882355,
+    "precision_malicious": 0.46153846153846156,
+    "recall_malicious": 0.972972972972973,
+    "f1_malicious": 0.6260869565217392,
+    "false_positive_rate": 0.875,
+    "false_negative_rate": 0.02702702702702703,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          6,
+          42
+        ],
+        [
+          1,
+          36
+        ]
+      ],
+      "true_negative": 6,
+      "false_positive": 42,
+      "false_negative": 1,
+      "true_positive": 36
+    },
+    "model_path": "models\\email_classifier.pkl",
+    "model_sha256": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+    "breakdowns": {
+      "category": {
+        "legitimate_newsletter": {
+          "rows_evaluated": 2,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 2,
+            "1": 0
+          },
+          "accuracy": 1.0,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 2,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "legitimate_notification": {
+          "rows_evaluated": 5,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 5,
+            "1": 0
+          },
+          "accuracy": 0.2,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.8,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 1,
+            "false_positive": 4,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "legitimate_promotion": {
+          "rows_evaluated": 41,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 41,
+            "1": 0
+          },
+          "accuracy": 0.07317073170731707,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.926829268292683,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                3,
+                38
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 3,
+            "false_positive": 38,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "phishing": {
+          "rows_evaluated": 23,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 23
+          },
+          "accuracy": 1.0,
+          "precision_malicious": 1.0,
+          "recall_malicious": 1.0,
+          "f1_malicious": 1.0,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.0,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                23
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 23
+          }
+        },
+        "spam": {
+          "rows_evaluated": 14,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 14
+          },
+          "accuracy": 0.9285714285714286,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.9285714285714286,
+          "f1_malicious": 0.9629629629629629,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.07142857142857142,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                13
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1,
+            "true_positive": 13
+          }
+        }
+      },
+      "source": {
+        "gmail_secondary": {
+          "rows_evaluated": 35,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 4,
+            "1": 31
+          },
+          "accuracy": 0.9142857142857143,
+          "precision_malicious": 0.9117647058823529,
+          "recall_malicious": 1.0,
+          "f1_malicious": 0.9538461538461539,
+          "false_positive_rate": 0.75,
+          "false_negative_rate": 0.0,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                31
+              ]
+            ],
+            "true_negative": 1,
+            "false_positive": 3,
+            "false_negative": 0,
+            "true_positive": 31
+          }
+        },
+        "gmail_test": {
+          "rows_evaluated": 50,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 44,
+            "1": 6
+          },
+          "accuracy": 0.2,
+          "precision_malicious": 0.11363636363636363,
+          "recall_malicious": 0.8333333333333334,
+          "f1_malicious": 0.2,
+          "false_positive_rate": 0.8863636363636364,
+          "false_negative_rate": 0.16666666666666666,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                5,
+                39
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "true_negative": 5,
+            "false_positive": 39,
+            "false_negative": 1,
+            "true_positive": 5
+          }
+        }
+      }
+    }
+  },
+  "candidate": {
+    "rows_evaluated": 85,
+    "label_meanings": {
+      "0": "legitimate",
+      "1": "malicious"
+    },
+    "class_distribution": {
+      "0": 48,
+      "1": 37
+    },
+    "accuracy": 0.49411764705882355,
+    "precision_malicious": 0.4594594594594595,
+    "recall_malicious": 0.918918918918919,
+    "f1_malicious": 0.6126126126126126,
+    "false_positive_rate": 0.8333333333333334,
+    "false_negative_rate": 0.08108108108108109,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          8,
+          40
+        ],
+        [
+          3,
+          34
+        ]
+      ],
+      "true_negative": 8,
+      "false_positive": 40,
+      "false_negative": 3,
+      "true_positive": 34
+    },
+    "model_path": "models\\email_classifier_candidate.pkl",
+    "model_sha256": "972c6305f8c21f851fcdf3126da3f444a87ef9b8b4b795de8316491d8dd9ba40",
+    "breakdowns": {
+      "category": {
+        "legitimate_newsletter": {
+          "rows_evaluated": 2,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 2,
+            "1": 0
+          },
+          "accuracy": 1.0,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 2,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "legitimate_notification": {
+          "rows_evaluated": 5,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 5,
+            "1": 0
+          },
+          "accuracy": 0.4,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.6,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 2,
+            "false_positive": 3,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "legitimate_promotion": {
+          "rows_evaluated": 41,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 41,
+            "1": 0
+          },
+          "accuracy": 0.0975609756097561,
+          "precision_malicious": 0.0,
+          "recall_malicious": 0.0,
+          "f1_malicious": 0.0,
+          "false_positive_rate": 0.9024390243902439,
+          "false_negative_rate": null,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                4,
+                37
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "true_negative": 4,
+            "false_positive": 37,
+            "false_negative": 0,
+            "true_positive": 0
+          }
+        },
+        "phishing": {
+          "rows_evaluated": 23,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 23
+          },
+          "accuracy": 1.0,
+          "precision_malicious": 1.0,
+          "recall_malicious": 1.0,
+          "f1_malicious": 1.0,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.0,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                23
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0,
+            "true_positive": 23
+          }
+        },
+        "spam": {
+          "rows_evaluated": 14,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 14
+          },
+          "accuracy": 0.7857142857142857,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.7857142857142857,
+          "f1_malicious": 0.88,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.21428571428571427,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                11
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 3,
+            "true_positive": 11
+          }
+        }
+      },
+      "source": {
+        "gmail_secondary": {
+          "rows_evaluated": 35,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 4,
+            "1": 31
+          },
+          "accuracy": 0.8857142857142857,
+          "precision_malicious": 0.9354838709677419,
+          "recall_malicious": 0.9354838709677419,
+          "f1_malicious": 0.9354838709677419,
+          "false_positive_rate": 0.5,
+          "false_negative_rate": 0.06451612903225806,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                29
+              ]
+            ],
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 2,
+            "true_positive": 29
+          }
+        },
+        "gmail_test": {
+          "rows_evaluated": 50,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 44,
+            "1": 6
+          },
+          "accuracy": 0.22,
+          "precision_malicious": 0.11627906976744186,
+          "recall_malicious": 0.8333333333333334,
+          "f1_malicious": 0.20408163265306123,
+          "false_positive_rate": 0.8636363636363636,
+          "false_negative_rate": 0.16666666666666666,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                6,
+                38
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "true_negative": 6,
+            "false_positive": 38,
+            "false_negative": 1,
+            "true_positive": 5
+          }
+        }
+      }
+    }
+  },
+  "candidate_minus_baseline": {
+    "accuracy": 0.0,
+    "precision_malicious": -0.002079002079002079,
+    "recall_malicious": -0.05405405405405406,
+    "f1_malicious": -0.013474343909126607,
+    "false_positive_rate": -0.04166666666666663,
+    "false_negative_rate": 0.05405405405405406,
+    "true_negative": 2,
+    "false_positive": -2,
+    "false_negative": 2,
+    "true_positive": -2
+  },
+  "contains_email_bodies": false
+}

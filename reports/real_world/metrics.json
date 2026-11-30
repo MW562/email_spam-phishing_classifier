@@ -1,0 +1,47 @@
+{
+  "rows_evaluated": 85,
+  "label_meanings": {
+    "0": "legitimate",
+    "1": "malicious"
+  },
+  "class_distribution": {
+    "0": 48,
+    "1": 37
+  },
+  "accuracy": 0.49411764705882355,
+  "precision_malicious": 0.46153846153846156,
+  "recall_malicious": 0.972972972972973,
+  "f1_malicious": 0.6260869565217392,
+  "false_positive_rate": 0.875,
+  "false_negative_rate": 0.02702702702702703,
+  "confusion_matrix": {
+    "label_order": [
+      0,
+      1
+    ],
+    "values": [
+      [
+        6,
+        42
+      ],
+      [
+        1,
+        36
+      ]
+    ],
+    "true_negative": 6,
+    "false_positive": 42,
+    "false_negative": 1,
+    "true_positive": 36
+  },
+  "provenance": {
+    "model_path": "models\\email_classifier.pkl",
+    "model_sha256": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+    "data_path": "data\\evaluation\\real_world.csv",
+    "data_sha256": "fe895558c9c42c9201eee4812054a06e1f8d15594125eb3229f05b2b82caacfb",
+    "split": "all",
+    "test_size": null,
+    "random_state": null,
+    "warning": "All supplied rows were evaluated; they may overlap the model's training data."
+  }
+}

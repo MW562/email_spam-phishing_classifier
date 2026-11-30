@@ -1,0 +1,405 @@
+{
+  "data": {
+    "path": "data\\processed\\emails.csv",
+    "sha256": "172039a794ded14edc4ea0a4720e6af7b6682b502bfd4db3679443195e79bdcd",
+    "rows": 8088,
+    "manifest": "reports\\candidate\\split_manifest.csv",
+    "manifest_sha256": "092b262f2ba8d2d60124cc87d78e57e0ad8cd71157eeac480ac8b1786954d591",
+    "manifest_split": "test"
+  },
+  "baseline": {
+    "rows_evaluated": 8088,
+    "label_meanings": {
+      "0": "legitimate",
+      "1": "malicious"
+    },
+    "class_distribution": {
+      "0": 3977,
+      "1": 4111
+    },
+    "accuracy": 0.9851632047477745,
+    "precision_malicious": 0.982354363065023,
+    "recall_malicious": 0.9885672585745561,
+    "f1_malicious": 0.98545101842871,
+    "false_positive_rate": 0.01835554438018607,
+    "false_negative_rate": 0.011432741425443932,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          3904,
+          73
+        ],
+        [
+          47,
+          4064
+        ]
+      ],
+      "true_negative": 3904,
+      "false_positive": 73,
+      "false_negative": 47,
+      "true_positive": 4064
+    },
+    "model_path": "models\\email_classifier.pkl",
+    "model_sha256": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+    "breakdowns": {
+      "source": {
+        "Enron": {
+          "rows_evaluated": 5858,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 3118,
+            "1": 2740
+          },
+          "accuracy": 0.9854899283031752,
+          "precision_malicious": 0.9801084990958409,
+          "recall_malicious": 0.9890510948905109,
+          "f1_malicious": 0.9845594913714805,
+          "false_positive_rate": 0.01763951250801796,
+          "false_negative_rate": 0.010948905109489052,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                3063,
+                55
+              ],
+              [
+                30,
+                2710
+              ]
+            ],
+            "true_negative": 3063,
+            "false_positive": 55,
+            "false_negative": 30,
+            "true_positive": 2710
+          }
+        },
+        "Nazario": {
+          "rows_evaluated": 327,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 327
+          },
+          "accuracy": 0.9847094801223242,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.9847094801223242,
+          "f1_malicious": 0.9922958397534669,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.01529051987767584,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                322
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 5,
+            "true_positive": 322
+          }
+        },
+        "Nigerian_Fraud": {
+          "rows_evaluated": 705,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 705
+          },
+          "accuracy": 0.9971631205673759,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.9971631205673759,
+          "f1_malicious": 0.9985795454545454,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.0028368794326241137,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                703
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 2,
+            "true_positive": 703
+          }
+        },
+        "SpamAssasin": {
+          "rows_evaluated": 1198,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 859,
+            "1": 339
+          },
+          "accuracy": 0.9766277128547579,
+          "precision_malicious": 0.9481268011527377,
+          "recall_malicious": 0.9705014749262537,
+          "f1_malicious": 0.9591836734693877,
+          "false_positive_rate": 0.020954598370197905,
+          "false_negative_rate": 0.029498525073746312,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                841,
+                18
+              ],
+              [
+                10,
+                329
+              ]
+            ],
+            "true_negative": 841,
+            "false_positive": 18,
+            "false_negative": 10,
+            "true_positive": 329
+          }
+        }
+      }
+    }
+  },
+  "candidate": {
+    "rows_evaluated": 8088,
+    "label_meanings": {
+      "0": "legitimate",
+      "1": "malicious"
+    },
+    "class_distribution": {
+      "0": 3977,
+      "1": 4111
+    },
+    "accuracy": 0.9786102868447082,
+    "precision_malicious": 0.9830716388616291,
+    "recall_malicious": 0.9747020189734857,
+    "f1_malicious": 0.9788689385611336,
+    "false_positive_rate": 0.017349761126477244,
+    "false_negative_rate": 0.02529798102651423,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          3908,
+          69
+        ],
+        [
+          104,
+          4007
+        ]
+      ],
+      "true_negative": 3908,
+      "false_positive": 69,
+      "false_negative": 104,
+      "true_positive": 4007
+    },
+    "model_path": "models\\email_classifier_candidate.pkl",
+    "model_sha256": "972c6305f8c21f851fcdf3126da3f444a87ef9b8b4b795de8316491d8dd9ba40",
+    "breakdowns": {
+      "source": {
+        "Enron": {
+          "rows_evaluated": 5858,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 3118,
+            "1": 2740
+          },
+          "accuracy": 0.9738818709457152,
+          "precision_malicious": 0.976427255985267,
+          "recall_malicious": 0.9675182481751825,
+          "f1_malicious": 0.9719523373052246,
+          "false_positive_rate": 0.02052597819114817,
+          "false_negative_rate": 0.032481751824817516,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                3054,
+                64
+              ],
+              [
+                89,
+                2651
+              ]
+            ],
+            "true_negative": 3054,
+            "false_positive": 64,
+            "false_negative": 89,
+            "true_positive": 2651
+          }
+        },
+        "Nazario": {
+          "rows_evaluated": 327,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 327
+          },
+          "accuracy": 0.9938837920489296,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.9938837920489296,
+          "f1_malicious": 0.9969325153374233,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.0061162079510703364,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                325
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 2,
+            "true_positive": 325
+          }
+        },
+        "Nigerian_Fraud": {
+          "rows_evaluated": 705,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 0,
+            "1": 705
+          },
+          "accuracy": 0.9971631205673759,
+          "precision_malicious": 1.0,
+          "recall_malicious": 0.9971631205673759,
+          "f1_malicious": 0.9985795454545454,
+          "false_positive_rate": null,
+          "false_negative_rate": 0.0028368794326241137,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                703
+              ]
+            ],
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 2,
+            "true_positive": 703
+          }
+        },
+        "SpamAssasin": {
+          "rows_evaluated": 1198,
+          "label_meanings": {
+            "0": "legitimate",
+            "1": "malicious"
+          },
+          "class_distribution": {
+            "0": 859,
+            "1": 339
+          },
+          "accuracy": 0.986644407345576,
+          "precision_malicious": 0.984984984984985,
+          "recall_malicious": 0.967551622418879,
+          "f1_malicious": 0.9761904761904762,
+          "false_positive_rate": 0.005820721769499418,
+          "false_negative_rate": 0.032448377581120944,
+          "confusion_matrix": {
+            "label_order": [
+              0,
+              1
+            ],
+            "values": [
+              [
+                854,
+                5
+              ],
+              [
+                11,
+                328
+              ]
+            ],
+            "true_negative": 854,
+            "false_positive": 5,
+            "false_negative": 11,
+            "true_positive": 328
+          }
+        }
+      }
+    }
+  },
+  "candidate_minus_baseline": {
+    "accuracy": -0.006552917903066335,
+    "precision_malicious": 0.0007172757966060761,
+    "recall_malicious": -0.013865239601070334,
+    "f1_malicious": -0.006582079867576418,
+    "false_positive_rate": -0.001005783253708828,
+    "false_negative_rate": 0.013865239601070297,
+    "true_negative": 4,
+    "false_positive": -4,
+    "false_negative": 57,
+    "true_positive": -57
+  },
+  "contains_email_bodies": false
+}
