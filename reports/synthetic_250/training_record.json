@@ -1,0 +1,155 @@
+{
+  "experiment": "synthetic_legitimate_250_v1",
+  "created_with": {
+    "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "packages": {
+      "cloudpickle": "3.1.2",
+      "joblib": "1.6.0",
+      "narwhals": "2.25.0",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "python-dateutil": "2.9.0.post0",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.1",
+      "six": "1.17.0",
+      "threadpoolctl": "3.6.0",
+      "tzdata": "2026.3"
+    }
+  },
+  "inputs": {
+    "original_data": {
+      "path": "data\\processed\\emails.csv",
+      "sha256": "172039a794ded14edc4ea0a4720e6af7b6682b502bfd4db3679443195e79bdcd"
+    },
+    "baseline_model": {
+      "path": "models\\email_classifier.pkl",
+      "sha256_before": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0",
+      "sha256_after": "4c03d91e6d74021715076cf732da80e03e859c9af9daf8319942d83bc7cd30f0"
+    },
+    "prepared_synthetic_data": {
+      "path": "data\\processed\\synthetic_legitimate_250.csv",
+      "sha256": "0f9521191c35c9f81843078ea4e060e839c14dc8b37b9a07245c370750f1730c"
+    },
+    "synthetic_manifest": {
+      "path": "reports\\synthetic_250\\ingestion_manifest.csv",
+      "sha256": "09d21f00331c5ed41689ada1936525318d44d7cc1d4efea2fb4794b236dba5d1"
+    },
+    "ingestion_report": {
+      "path": "reports\\synthetic_250\\ingestion_report.json",
+      "sha256": "7b50bb4416c09c4060703b9191c5e0b6affe7243c9258532292ac30db1aeaec9"
+    }
+  },
+  "dataset": {
+    "original_train_rows": 32349,
+    "synthetic_train_rows": 250,
+    "total_train_rows": 32599,
+    "holdout_rows": 8088,
+    "synthetic_composition": [
+      {
+        "category": "legitimate_billing",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 28
+      },
+      {
+        "category": "legitimate_event_travel",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 24
+      },
+      {
+        "category": "legitimate_newsletter",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 51
+      },
+      {
+        "category": "legitimate_order_shipping",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 39
+      },
+      {
+        "category": "legitimate_promotion",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 70
+      },
+      {
+        "category": "legitimate_security",
+        "source": "synthetic_legitimate",
+        "label": 0,
+        "rows": 38
+      }
+    ],
+    "ingestion_status_counts": {
+      "selected": 250,
+      "eligible_not_selected": 50
+    }
+  },
+  "split": {
+    "method": "baseline-compatible stratified 80/20 split of original rows; synthetic rows added only to training",
+    "random_seed": 42,
+    "manifest_path": "C:\\Users\\Charlie\\Desktop\\email-phishing-scanner\\reports\\synthetic_250\\split_manifest.csv",
+    "manifest_sha256": "f4c4a68da6d3426dc80a57a9f3be055f5048188ce503e39eb5766afda5677db7"
+  },
+  "preprocessing": [
+    "decode HTML character references",
+    "Unicode NFKC normalization",
+    "remove Unicode Cf invisible formatting characters",
+    "collapse whitespace and trim",
+    "TF-IDF lowercase and Unicode accent stripping"
+  ],
+  "training": {
+    "architecture": "word TF-IDF + binary Logistic Regression",
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 60000
+    },
+    "logistic_regression": {
+      "max_iter": 2000,
+      "class_weight": "balanced",
+      "random_state": 42
+    }
+  },
+  "holdout_metrics": {
+    "rows_evaluated": 8088,
+    "accuracy": 0.9855341246290801,
+    "precision_malicious": 0.9823671497584541,
+    "recall_malicious": 0.989297008027244,
+    "f1_malicious": 0.9858199006181069,
+    "false_positive_rate": 0.01835554438018607,
+    "false_negative_rate": 0.01070299197275602,
+    "confusion_matrix": {
+      "label_order": [
+        0,
+        1
+      ],
+      "values": [
+        [
+          3904,
+          73
+        ],
+        [
+          44,
+          4067
+        ]
+      ],
+      "true_negative": 3904,
+      "false_positive": 73,
+      "false_negative": 44,
+      "true_positive": 4067
+    }
+  },
+  "artifact": {
+    "path": "models\\email_classifier_synthetic_250.pkl",
+    "sha256": "4e40692ff041fbf652dfc265f930732ad86415618d82c209bf4c02eafa51c5e7",
+    "bytes": 2845364
+  },
+  "diagnostic_dataset_used_for_training": false
+}

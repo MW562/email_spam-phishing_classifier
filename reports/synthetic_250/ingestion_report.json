@@ -1,0 +1,56 @@
+{
+  "input": {
+    "path": "C:\\Users\\Charlie\\Desktop\\email-phishing-scanner\\data\\synthetic\\synthetic_legitimate.csv",
+    "sha256": "9a4fc4442abe32e2946ae890262a6095acb75ad8198493edc8ab240d2688abd5",
+    "rows": 300
+  },
+  "training_exclusion": {
+    "path": "C:\\Users\\Charlie\\Desktop\\email-phishing-scanner\\data\\processed\\emails.csv",
+    "sha256": "172039a794ded14edc4ea0a4720e6af7b6682b502bfd4db3679443195e79bdcd"
+  },
+  "evaluation_exclusions": [
+    {
+      "path": "C:\\Users\\Charlie\\Desktop\\email-phishing-scanner\\data\\evaluation\\real_world.csv",
+      "sha256": "fe895558c9c42c9201eee4812054a06e1f8d15594125eb3229f05b2b82caacfb"
+    }
+  ],
+  "required_columns": [
+    "subject",
+    "body",
+    "label",
+    "category",
+    "source"
+  ],
+  "expected_label": 0,
+  "quantity_requested": 250,
+  "quantity_selected": 250,
+  "random_seed": 42,
+  "selection_method": "ascending SHA-256 of '<seed>:<normalized-record-sha256>'",
+  "status_counts": {
+    "selected": 250,
+    "eligible_not_selected": 50
+  },
+  "external_overlap_counts": {},
+  "selected_by_category": {
+    "legitimate_promotion": 70,
+    "legitimate_newsletter": 51,
+    "legitimate_order_shipping": 39,
+    "legitimate_security": 38,
+    "legitimate_billing": 28,
+    "legitimate_event_travel": 24
+  },
+  "selected_by_source": {
+    "synthetic_legitimate": 250
+  },
+  "contains_email_bodies": false,
+  "outputs": {
+    "prepared_data": {
+      "path": "data\\processed\\synthetic_legitimate_250.csv",
+      "sha256": "0f9521191c35c9f81843078ea4e060e839c14dc8b37b9a07245c370750f1730c"
+    },
+    "manifest": {
+      "path": "reports\\synthetic_250\\ingestion_manifest.csv",
+      "sha256": "09d21f00331c5ed41689ada1936525318d44d7cc1d4efea2fb4794b236dba5d1"
+    }
+  }
+}
