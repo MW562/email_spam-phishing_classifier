@@ -1,0 +1,121 @@
+model,associated_class,associated_class_name,rank_within_class,feature,coefficient,original_document_frequency,synthetic_document_frequency,synthetic_group_kind,dominant_synthetic_group,synthetic_group_concentration,synthetic_only_in_supplied_corpora
+baseline,0,legitimate,1,enron,-10.653661002451702,7082,0,template_id,,0.0,False
+baseline,0,legitimate,2,vince,-5.954799331317696,2842,0,template_id,,0.0,False
+baseline,0,legitimate,3,2002,-5.469722587776562,3677,0,template_id,,0.0,False
+baseline,0,legitimate,4,thanks,-5.178282699422784,7489,50,template_id,0-01,0.5,False
+baseline,0,legitimate,5,2001,-4.9084322160971485,4890,0,template_id,,0.0,False
+baseline,0,legitimate,6,louise,-4.644990202542411,1712,0,template_id,,0.0,False
+baseline,0,legitimate,7,2000,-4.468022266130826,5198,0,template_id,,0.0,False
+baseline,0,legitimate,8,the,-4.447697445173467,31848,475,template_id,0-03,0.05263157894736842,False
+baseline,0,legitimate,9,attached,-4.393548991790375,3698,0,template_id,,0.0,False
+baseline,0,legitimate,10,713,-4.1956146675876145,1893,0,template_id,,0.0,False
+baseline,0,legitimate,11,ect,-3.96924183816287,3254,0,template_id,,0.0,False
+baseline,0,legitimate,12,on,-3.865222746651993,22670,100,template_id,0-03,0.25,False
+baseline,0,legitimate,13,wrote,-3.827165384441022,1774,0,template_id,,0.0,False
+baseline,0,legitimate,14,gas,-3.303194674426819,2915,0,template_id,,0.0,False
+baseline,0,legitimate,15,that,-3.2980593977389763,19474,50,template_id,1-17,0.5,False
+baseline,0,legitimate,16,01,-3.218240423141908,3960,0,template_id,,0.0,False
+baseline,0,legitimate,17,deal,-3.1992979123590084,3407,0,template_id,,0.0,False
+baseline,0,legitimate,18,energy,-3.1709661857099904,2601,0,template_id,,0.0,False
+baseline,0,legitimate,19,doc,-3.124387563754105,807,0,template_id,,0.0,False
+baseline,0,legitimate,20,meeting,-3.0738566465995416,2339,75,template_id,0-18,0.3333333333333333,False
+baseline,0,legitimate,21,houston,-3.022814269452785,2086,0,template_id,,0.0,False
+baseline,0,legitimate,22,date,-2.9331592618226208,4348,0,template_id,,0.0,False
+baseline,0,legitimate,23,url,-2.89958870993296,1115,0,template_id,,0.0,False
+baseline,0,legitimate,24,pm,-2.887253545993793,5259,0,template_id,,0.0,False
+baseline,0,legitimate,25,enron com,-2.8674738155084967,2173,0,template_id,,0.0,False
+baseline,0,legitimate,26,url http,-2.866590875034857,725,0,template_id,,0.0,False
+baseline,0,legitimate,27,group,-2.8602845394979917,4159,0,template_id,,0.0,False
+baseline,0,legitimate,28,meter,-2.7612928083805115,837,0,template_id,,0.0,False
+baseline,0,legitimate,29,power,-2.7427956446081088,2707,0,template_id,,0.0,False
+baseline,0,legitimate,30,questions,-2.6778175457959192,3712,50,template_id,0-04,0.5,False
+baseline,1,malicious,1,your,7.398693665668736,20826,225,template_id,0-03,0.1111111111111111,False
+baseline,1,malicious,2,you,5.579096376617142,27197,150,template_id,0-17,0.16666666666666666,False
+baseline,1,malicious,3,account,4.501992339390343,4948,175,template_id,0-07,0.14285714285714285,False
+baseline,1,malicious,4,money,4.362799871010773,5988,0,template_id,,0.0,False
+baseline,1,malicious,5,no,4.024811213643193,10645,350,template_id,1-11,0.07142857142857142,False
+baseline,1,malicious,6,here,3.979695747446743,10605,25,template_id,0-03,1.0,False
+baseline,1,malicious,7,email,3.916068720264281,9186,25,template_id,1-18,1.0,False
+baseline,1,malicious,8,our,3.7319501161537354,13642,150,template_id,0-01,0.16666666666666666,False
+baseline,1,malicious,9,2004,3.6607335593041674,1377,0,template_id,,0.0,False
+baseline,1,malicious,10,2005,3.6305449038202946,1444,0,template_id,,0.0,False
+baseline,1,malicious,11,online,3.282791306369839,3271,0,template_id,,0.0,False
+baseline,1,malicious,12,remove,3.28105229810724,1823,0,template_id,,0.0,False
+baseline,1,malicious,13,click here,3.1263204205287516,2446,0,template_id,,0.0,False
+baseline,1,malicious,14,company,3.037853500809887,5725,25,template_id,1-12,1.0,False
+baseline,1,malicious,15,de,3.024505134994612,1325,0,template_id,,0.0,False
+baseline,1,malicious,16,life,2.9766432295543344,2599,0,template_id,,0.0,False
+baseline,1,malicious,17,software,2.9436190471451913,2382,40,template_id,1-11,0.025,False
+baseline,1,malicious,18,bank,2.900322164669553,3379,0,template_id,,0.0,False
+baseline,1,malicious,19,mobile,2.8898884180075077,1118,40,template_id,1-11,0.025,False
+baseline,1,malicious,20,info,2.7935907480156374,2258,0,template_id,,0.0,False
+baseline,1,malicious,21,hello,2.761217829726717,1848,0,template_id,,0.0,False
+baseline,1,malicious,22,now,2.7021128595486035,8854,25,template_id,0-00,1.0,False
+baseline,1,malicious,23,viagra,2.6715618707536595,862,0,template_id,,0.0,False
+baseline,1,malicious,24,utf,2.631032157047062,265,0,template_id,,0.0,False
+baseline,1,malicious,25,investment,2.617107979087497,2881,25,template_id,1-06,1.0,False
+baseline,1,malicious,26,statements,2.6052239385601452,876,0,template_id,,0.0,False
+baseline,1,malicious,27,site,2.604022169608398,3045,0,template_id,,0.0,False
+baseline,1,malicious,28,quality,2.5959669523536246,1543,0,template_id,,0.0,False
+baseline,1,malicious,29,free,2.5848750099659994,5579,25,template_id,0-08,1.0,False
+baseline,1,malicious,30,meds,2.4420402292034367,560,0,template_id,,0.0,False
+candidate,0,legitimate,1,your,-2.7328985197520694,20826,225,template_id,0-03,0.1111111111111111,False
+candidate,0,legitimate,2,you,-1.407758739433285,27197,150,template_id,0-17,0.16666666666666666,False
+candidate,0,legitimate,3,the,-1.3716271511516385,31848,475,template_id,0-03,0.05263157894736842,False
+candidate,0,legitimate,4,we,-1.3303073731049828,18472,175,template_id,0-03,0.14285714285714285,False
+candidate,0,legitimate,5,in,-1.0875687570007682,24808,175,template_id,0-01,0.14285714285714285,False
+candidate,0,legitimate,6,next,-1.0731060754118829,5006,150,template_id,0-03,0.16666666666666666,False
+candidate,0,legitimate,7,this,-1.069253516731074,22710,225,template_id,1-00,0.1111111111111111,False
+candidate,0,legitimate,8,for,-1.0081859224155856,28194,350,template_id,1-00,0.07142857142857142,False
+candidate,0,legitimate,9,our,-1.0069922159933755,13642,150,template_id,0-01,0.16666666666666666,False
+candidate,0,legitimate,10,on,-0.9221994608805987,22670,100,template_id,0-03,0.25,False
+candidate,0,legitimate,11,weekend,-0.9207295987874293,678,50,template_id,0-01,0.5,False
+candidate,0,legitimate,12,and,-0.9149736019146667,28826,200,template_id,0-01,0.125,False
+candidate,0,legitimate,13,if,-0.8751093333461154,16313,100,template_id,0-10,0.25,False
+candidate,0,legitimate,14,received,-0.8250791398066907,2630,25,template_id,0-17,1.0,False
+candidate,0,legitimate,15,course,-0.802977637341887,1581,25,template_id,0-13,1.0,False
+candidate,0,legitimate,16,at,-0.795490676542385,15936,75,template_id,0-18,0.3333333333333333,False
+candidate,0,legitimate,17,booking,-0.7803227612901681,86,50,template_id,0-14,0.5,False
+candidate,0,legitimate,18,community,-0.7740947644082835,609,88,template_id,0-18,0.2840909090909091,False
+candidate,0,legitimate,19,activity,-0.7661653981825259,685,50,template_id,0-18,0.5,False
+candidate,0,legitimate,20,have,-0.7649338630158613,20600,100,template_id,0-03,0.25,False
+candidate,0,legitimate,21,in your,-0.7636540190617874,3578,125,template_id,0-07,0.2,False
+candidate,0,legitimate,22,monthly,-0.7465850739466452,633,75,template_id,0-03,0.3333333333333333,False
+candidate,0,legitimate,23,your account,-0.7379009887651538,2257,100,template_id,0-07,0.25,False
+candidate,0,legitimate,24,will,-0.724543749193534,17233,100,template_id,0-07,0.25,False
+candidate,0,legitimate,25,if you,-0.7243308371809644,10986,75,template_id,0-10,0.3333333333333333,False
+candidate,0,legitimate,26,store,-0.6921814581853898,683,25,template_id,0-01,1.0,False
+candidate,0,legitimate,27,scheduled,-0.6890927672357554,811,75,template_id,0-14,0.3333333333333333,False
+candidate,0,legitimate,28,for your,-0.6747853055300322,5277,50,template_id,0-16,0.5,False
+candidate,0,legitimate,29,change,-0.6577617802319025,2785,75,template_id,0-10,0.3333333333333333,False
+candidate,0,legitimate,30,few,-0.6364405508361926,2811,50,template_id,0-02,0.5,False
+candidate,1,malicious,1,an,1.8440799871181994,12013,275,template_id,1-11,0.09090909090909091,False
+candidate,1,malicious,2,without,1.3432288763329479,3490,125,template_id,1-00,0.2,False
+candidate,1,malicious,3,concerning,1.1556649117807996,612,150,template_id,1-15,0.16666666666666666,False
+candidate,1,malicious,4,correspondence,1.1551675746190906,498,150,template_id,1-11,0.16666666666666666,False
+candidate,1,malicious,5,unsolicited,1.1190044604400593,201,125,template_id,1-00,0.2,False
+candidate,1,malicious,6,advertisement,1.0823851468890957,606,100,template_id,1-15,0.25,False
+candidate,1,malicious,7,advertising,0.9863254623252042,515,75,template_id,1-00,0.3333333333333333,False
+candidate,1,malicious,8,circular,0.9463576985880391,29,75,template_id,1-03,0.3333333333333333,False
+candidate,1,malicious,9,information,0.9455777725258416,8643,150,template_id,1-10,0.16666666666666666,False
+candidate,1,malicious,10,no,0.9360727513720969,10645,350,template_id,1-11,0.07142857142857142,False
+candidate,1,malicious,11,or,0.8666681854806798,15530,75,template_id,1-02,0.3333333333333333,False
+candidate,1,malicious,12,correspondence an,0.864284619469134,0,75,template_id,1-16,0.3333333333333333,True
+candidate,1,malicious,13,refund,0.8519921942048828,141,25,template_id,1-17,1.0,False
+candidate,1,malicious,14,investment,0.8362561838688451,2881,25,template_id,1-06,1.0,False
+candidate,1,malicious,15,recipient,0.7991285548361218,467,50,template_id,1-02,0.5,False
+candidate,1,malicious,16,advertising for,0.7871313686132418,34,50,template_id,1-00,0.5,False
+candidate,1,malicious,17,provided,0.7732758210681991,1860,75,template_id,1-11,0.3333333333333333,False
+candidate,1,malicious,18,falsely,0.7647291003875295,38,75,template_id,1-16,0.3333333333333333,False
+candidate,1,malicious,19,claims,0.7604877669949822,929,100,template_id,1-04,0.25,False
+candidate,1,malicious,20,mechanism is,0.7582450543167507,2,75,template_id,1-08,0.3333333333333333,False
+candidate,1,malicious,21,mechanism,0.7582450543167507,121,75,template_id,1-08,0.3333333333333333,False
+candidate,1,malicious,22,unrequested,0.7501711056545566,1,50,template_id,1-01,0.5,False
+candidate,1,malicious,23,distributed,0.7501711056545566,338,50,template_id,1-01,0.5,False
+candidate,1,malicious,24,circular unrequested,0.7501711056545566,0,50,template_id,1-01,0.5,True
+candidate,1,malicious,25,donation,0.7323089687197301,92,25,template_id,1-16,1.0,False
+candidate,1,malicious,26,sales,0.7282123422754141,1563,25,template_id,1-03,1.0,False
+candidate,1,malicious,27,financial,0.7211143870266451,2448,25,template_id,1-05,1.0,False
+candidate,1,malicious,28,promotion,0.7199263309194253,533,50,template_id,1-02,0.5,False
+candidate,1,malicious,29,relationship,0.7188441199828924,806,50,template_id,1-00,0.5,False
+candidate,1,malicious,30,bulk,0.7110366145870296,326,50,template_id,1-00,0.5,False
