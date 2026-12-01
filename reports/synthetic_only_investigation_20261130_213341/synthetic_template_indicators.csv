@@ -1,0 +1,61 @@
+rank,feature,dominant_class,dominant_class_name,legitimate_document_frequency,malicious_document_frequency,class_purity,dominant_template,template_concentration,artifact_score
+1,about it,1,malicious,0,25,1.0,1-14,1.0,3.258096538021482
+2,your usual,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
+3,your statement,0,legitimate,25,0,1.0,0-16,1.0,3.258096538021482
+4,your scheduled,0,legitimate,25,0,1.0,0-14,1.0,3.258096538021482
+5,your requested,0,legitimate,25,0,1.0,0-11,1.0,3.258096538021482
+6,account activity,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
+7,account history,0,legitimate,25,0,1.0,0-17,1.0,3.258096538021482
+8,account message,1,malicious,0,25,1.0,1-08,1.0,3.258096538021482
+9,welcome,0,legitimate,25,0,1.0,0-12,1.0,3.258096538021482
+10,who,1,malicious,0,25,1.0,1-14,1.0,3.258096538021482
+11,who never,1,malicious,0,25,1.0,1-14,1.0,3.258096538021482
+12,will appear,0,legitimate,25,0,1.0,0-07,1.0,3.258096538021482
+13,will be,0,legitimate,25,0,1.0,0-18,1.0,3.258096538021482
+14,will bring,0,legitimate,25,0,1.0,0-04,1.0,3.258096538021482
+15,will discuss,0,legitimate,25,0,1.0,0-12,1.0,3.258096538021482
+16,with it,1,malicious,0,25,1.0,1-07,1.0,3.258096538021482
+17,with the,1,malicious,0,25,1.0,1-02,1.0,3.258096538021482
+18,without an,1,malicious,0,25,1.0,1-00,1.0,3.258096538021482
+19,without authorization,1,malicious,0,25,1.0,1-18,1.0,3.258096538021482
+20,without evidence,1,malicious,0,25,1.0,1-06,1.0,3.258096538021482
+21,without permission,1,malicious,0,25,1.0,1-15,1.0,3.258096538021482
+22,without recipient,1,malicious,0,25,1.0,1-19,1.0,3.258096538021482
+23,workplace,1,malicious,0,25,1.0,1-12,1.0,3.258096538021482
+24,workplace request,1,malicious,0,25,1.0,1-12,1.0,3.258096538021482
+25,wanted to,0,legitimate,25,0,1.0,0-09,1.0,3.258096538021482
+26,was recently,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
+27,was sent,1,malicious,0,25,1.0,1-00,1.0,3.258096538021482
+28,was thinking,0,legitimate,25,0,1.0,0-08,1.0,3.258096538021482
+29,we are,0,legitimate,25,0,1.0,0-18,1.0,3.258096538021482
+30,we discuss,0,legitimate,25,0,1.0,0-04,1.0,3.258096538021482
+31,we recap,0,legitimate,25,0,1.0,0-02,1.0,3.258096538021482
+32,we received,0,legitimate,25,0,1.0,0-17,1.0,3.258096538021482
+33,we will,0,legitimate,25,0,1.0,0-12,1.0,3.258096538021482
+34,week please,0,legitimate,25,0,1.0,0-12,1.0,3.258096538021482
+35,week the,0,legitimate,25,0,1.0,0-13,1.0,3.258096538021482
+36,weekend if,0,legitimate,25,0,1.0,0-08,1.0,3.258096538021482
+37,weekend offers,0,legitimate,25,0,1.0,0-01,1.0,3.258096538021482
+38,weekend our,0,legitimate,25,0,1.0,0-01,1.0,3.258096538021482
+39,updates on,0,legitimate,25,0,1.0,0-03,1.0,3.258096538021482
+40,use,0,legitimate,25,0,1.0,0-15,1.0,3.258096538021482
+41,use the,0,legitimate,25,0,1.0,0-15,1.0,3.258096538021482
+42,used,1,malicious,0,25,1.0,1-12,1.0,3.258096538021482
+43,using,0,legitimate,25,0,1.0,0-11,1.0,3.258096538021482
+44,using the,0,legitimate,25,0,1.0,0-11,1.0,3.258096538021482
+45,usual account,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
+46,usual booking,0,legitimate,25,0,1.0,0-15,1.0,3.258096538021482
+47,verifiable,1,malicious,0,25,1.0,1-06,1.0,3.258096538021482
+48,verifiable terms,1,malicious,0,25,1.0,1-06,1.0,3.258096538021482
+49,volunteer,0,legitimate,25,0,1.0,0-18,1.0,3.258096538021482
+50,volunteer update,0,legitimate,25,0,1.0,0-18,1.0,3.258096538021482
+51,want,0,legitimate,25,0,1.0,0-08,1.0,3.258096538021482
+52,want to,0,legitimate,25,0,1.0,0-08,1.0,3.258096538021482
+53,wanted,0,legitimate,25,0,1.0,0-09,1.0,3.258096538021482
+54,account notice,1,malicious,0,25,1.0,1-08,1.0,3.258096538021482
+55,account once,0,legitimate,25,0,1.0,0-07,1.0,3.258096538021482
+56,account settings,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
+57,account this,0,legitimate,25,0,1.0,0-16,1.0,3.258096538021482
+58,account trouble,1,malicious,0,25,1.0,1-09,1.0,3.258096538021482
+59,account update,0,legitimate,25,0,1.0,0-11,1.0,3.258096538021482
+60,action,0,legitimate,25,0,1.0,0-10,1.0,3.258096538021482
